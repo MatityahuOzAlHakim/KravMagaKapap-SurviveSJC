@@ -1,3 +1,10 @@
+/*
+ * Copyright © 2026 - Rafael Araújo Bento dos Santos
+ * Todos os direitos reservados.
+ *
+ * Código-fonte protegido por direitos autorais.
+ * Reprodução ou distribuição não autorizada é proibida.
+ */
 //Menu Hamburguer
 const menuBtn = document.getElementById('menuBtn');
 const mobileDrawer = document.getElementById('mobileDrawer');
