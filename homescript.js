@@ -4,6 +4,8 @@
  *
  * Código-fonte protegido por direitos autorais.
  * Reprodução ou distribuição não autorizada é proibida.
+ * 
+ * Desenvolvedor: Matityahu Oz Al Hakim.
  */
 //Menu Hamburguer
 const menuBtn = document.getElementById('menuBtn');
