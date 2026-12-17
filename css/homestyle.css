@@ -309,10 +309,6 @@ p {
   font-size: 0.95rem;
 }
 
-#perfil_araujo {
-  border: 3px solid var(--red-primary);
-}
-
 #losango {
     width: 270px;
     height: 186px;
