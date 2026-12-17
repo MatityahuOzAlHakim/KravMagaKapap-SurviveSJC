@@ -283,7 +283,7 @@ p {
 }
 
 /* 1. Home + One Sentence Pitch */
-.hero-emblem-box {
+.emblem-box {
   margin-top: 1.75rem;
   background: var(--bg-card);
   border: 2px solid var(--border-red);
@@ -292,7 +292,7 @@ p {
   box-shadow: 0 0 28px var(--red-glow);
 }
 
-.hero-emblem-box img {
+.emblem-box img {
   width: 175px;
   height: 175px;
   border-radius: 50%;
@@ -301,13 +301,28 @@ p {
   margin-bottom: 0.85rem;
 }
 
-.hero-emblem-box .caption {
+.emblem-box .caption {
   font-family: var(--font-display);
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--white);
   font-size: 0.95rem;
 }
+
+#perfil_araujo {
+  border: 3px solid var(--red-primary);
+}
+
+#losango {
+    width: 270px;
+    height: 186px;
+    clip-path: polygon(
+        50% 0%,
+        100% 50%,
+        50% 100%,
+        0% 50%
+    );
+  }
 
 .one-sentence-pitch {
   background: linear-gradient(135deg, rgba(225, 29, 38, 0.18), rgba(22, 22, 27, 0.95));
