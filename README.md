@@ -12,3 +12,5 @@ de direitos autorais.
 Nenhuma parte deste projeto poderá ser reproduzida,
 modificada, distribuída ou utilizada comercialmente
 sem autorização prévia e expressa do titular.
+
+Desenvolvedor: Matityahu Oz Al Hakim.
