@@ -963,8 +963,7 @@ footer {
   align-self: start;
 }
 
-  #para-quem-e .stack,
-  #quotes .stack {
+  #para-quem-e .stack {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
@@ -1013,6 +1012,7 @@ footer {
   .pillar-card ul {
     list-style: none;
     margin-top: 0.75rem;
+    padding-left: 0;
   }
 
   .pillar-card li {
@@ -1034,11 +1034,16 @@ footer {
     letter-spacing: 0.08em;
   }
 
+  .review-card {
+  display: flex;
+  flex-direction: column;
+}
+
   .review-author {
     font-family: var(--font-display);
     text-transform: uppercase;
     color: var(--white);
-    margin-top: 0.85rem;
+    margin-top: auto;
   }
 
   .review-meta {
@@ -1049,6 +1054,8 @@ footer {
   blockquote.quote-box {
     background: var(--bg-dark);
     border-left: 4px solid var(--red-primary);
+    display: flex;
+    flex-direction: column;
   }
 
   blockquote.quote-box p {
@@ -1056,13 +1063,15 @@ footer {
     text-transform: uppercase;
     color: var(--white);
     font-size: 1.15rem;
-    margin-bottom: 0.55rem;
+    margin-bottom: 0;
   }
 
   blockquote.quote-box cite {
     font-style: normal;
     color: var(--red-bright);
     font-weight: 600;
+    margin-top: auto;
+    padding-top: 0.75rem;
   }
 
   .map-wrapper {
