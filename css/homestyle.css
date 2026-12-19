@@ -761,7 +761,7 @@ footer {
     display: none;
   }
 
-  /* Links de navegação na mesma linha, alinhados à direita */
+  /* Links de navegação */
   header .mobile-drawer,
   header .mobile-drawer.open {
     width: auto;
@@ -791,9 +791,7 @@ footer {
 
   header .mobile-drawer a:hover,
   header .mobile-drawer a:focus-visible {
-    color: var(--white);
-    background: rgba(225, 29, 38, 0.14);
-    border-bottom-color: var(--red-bright);
+    color: var(--red-bright);
   }
 
   /* Contêiner geral das seções */
@@ -889,7 +887,6 @@ footer {
     border-radius: 50%;
     object-fit: cover;
     margin: 0 auto 1rem;
-    border: 2px solid var(--red-primary);
   }
 
   #losango {
@@ -906,6 +903,8 @@ footer {
     flex-wrap: wrap;
     gap: 1rem;
     margin-top: 1.5rem;
+    justify-content: center;
+    align-items: center;
   }
 
   .btn-cta,
@@ -960,6 +959,10 @@ footer {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  #mestre-rafael {
+  align-self: start;
+}
+
   #para-quem-e .stack,
   #quotes .stack {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -978,7 +981,12 @@ footer {
 
   .card {
     border-top: 3px solid var(--red-primary);
+    position: relative;
   }
+
+  .card h3 {
+  padding-right: 7.5rem;
+}
 
   .badge {
     font-family: var(--font-display);
@@ -989,6 +997,9 @@ footer {
     padding: 0.2rem 0.55rem;
     letter-spacing: 0.08em;
     white-space: nowrap;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
   }
 
   .pillar-num {
