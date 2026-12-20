@@ -1119,8 +1119,7 @@ footer {
 
   #faq-extra:not(.faq-hidden) {
     display: grid;
-    gap: 1rem;
-    margin-top: 1rem;
+    gap: 1.25rem;
   }
 
   .faq-button {
